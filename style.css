@@ -19,3 +19,13 @@ dialog{background:var(--panel);border:1px solid #35445a;width:min(96vw,660px);pa
 .filter{margin-bottom:20px}.custom{width:64%;height:80%;max-width:145px;object-fit:contain}.custom+span{display:none}.brand .custom,.result .custom,.mini .custom{width:38px;height:38px}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:var(--mint);color:#08241c;border-radius:12px;padding:12px 20px;box-shadow:0 6px 40px #0007;font-weight:bold;z-index:20}
 @media(min-width:1041px){.hero{background-position:center 47%}.illustration .sprite{width:clamp(109px,8.35vw,149px)}.intro .illustration .sprite{width:141px}}.stat{min-width:0}.stat b{font-variant-numeric:tabular-nums}nav a{padding-block:9px}.art svg{max-width:100%}.fields>button{align-self:end;height:45px}
 @media(max-width:615px){.hero h1 em{display:block}.hero{background-image:linear-gradient(90deg,#081725e8,#081728a6 44%,#10193005 88%),url(island.webp)}.fields label:has(#coeff),.fields label:has(#guide){grid-column:1/-1}.fields label:has(#guide)+label{grid-column:1/-1}.stat b{overflow-wrap:anywhere}}
+.langs{display:inline-flex;align-items:center;padding:3px;background:#090f19;border:1px solid var(--line);border-radius:11px;gap:3px}
+.langs button{line-height:1;border:0;padding:8px 12px;color:var(--muted);background:none;border-radius:8px;font-size:14px}
+.langs button[aria-pressed=true]{color:var(--mint);background:#54e7bb21}
+.langs button:hover{color:white}
+aside .langs{display:flex;margin:0 10px 15px}
+aside .langs button{flex:1}
+aside .brand{margin-bottom:18px}
+nav h4:first-child{margin-top:15px}
+@media(max-width:835px){aside .langs{display:none}header{gap:6px;padding:10px}header .brand{margin-right:auto}.langs button{padding:8px}header .brand{font-size:19px}}
+@media(max-width:365px){header .brand .sprite{display:none}header .brand{font-size:17px}.langs button{padding:7px}}

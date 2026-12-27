@@ -1,5 +1,16 @@
-# Fruit Atlas
-Česká fanouškovská wiki hry Grow a Fruit to Fight! Data vycházejí z dodaných konfigurací a Fruit Atlasu v0.2. Web nepotřebuje serverovou aplikaci ani sestavení.
+# Fruit Atlas — CZ / EN
+
+## English
+Open index.html in your browser. The CZ / EN buttons in the sidebar or mobile header switch languages. Language, saved builds, measurements and collection are stored in the browser. The default language is Czech. Share an English link by adding ?lang=en before the hash, e.g. ?lang=en#fruits/dragon.
+
+To publish on GitHub Pages, extract this archive and upload its contents to the root of your main branch. Select Settings / Pages / Deploy from a branch / main / (root) and save. No build step is needed. The standalone offline HTML is distributed separately.
+
+To replace artwork, put local PNG or WebP files in icons/ and edit the images object in icons.js. Use the route after the hash as the key, e.g. "fruits/dragon": "icons/dragon.webp". Numeric IDs are supported on records with an icone field. Item keys take precedence. No files are fetched automatically from Roblox.
+
+## Čeština
+Jazyk se přepíná tlačítky CZ / EN a pamatuje si ho prohlížeč. Anglickou verzi lze sdílet přidáním ?lang=en před # v adrese.
+
+Česko-anglická fanouškovská wiki hry Grow a Fruit to Fight! Data vycházejí z dodaných konfigurací a Fruit Atlasu v0.2. Web nepotřebuje serverovou aplikaci ani sestavení.
 
 ## GitHub Pages
 1. Rozbal ZIP. Vytvoř na GitHubu repozitář, například fruit-atlas. U GitHub Free použij veřejný repozitář pouze tehdy, když chceš obsah zveřejnit.
