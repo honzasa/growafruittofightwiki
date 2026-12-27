@@ -16,7 +16,7 @@ Jazyk se přepíná tlačítky CZ / EN a pamatuje si ho prohlížeč. Anglickou 
 1. Rozbal ZIP. Vytvoř na GitHubu repozitář, například fruit-atlas. U GitHub Free použij veřejný repozitář pouze tehdy, když chceš obsah zveřejnit.
 2. Pomocí Add file / Upload files nahraj obsah archivu přímo do kořene větve main. Soubor index.html musí být vedle app.js a dalších souborů. Potvrď Commit changes.
 3. V Settings / Pages zvol Deploy from a branch, větev main a složku / (root). Ulož přes Save. Odkaz po nasazení najdeš na stejné stránce.
-4. Adresa bude obvykle https://UZIVATEL.github.io/fruit-atlas/ a detail ovoce má například koncovku #fruits/dragon.
+4. Adresa bude obvykle [https://honzasa.github.io/growafruittofightwiki/] a detail ovoce má například koncovku #fruits/dragon.
 
 Dokumentace https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
